@@ -825,3 +825,14 @@ html:has(body.telas){scroll-behavior:auto}
   .telas .hero .arch.logo-arch{aspect-ratio:auto;padding:14px 0;border-radius:999px 999px 22px 22px}
   .logo-arch img{width:auto;height:230px;max-width:90%}
 }
+.selo-findable{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 16px 6px 8px;border-radius:999px;background:#fff;color:#4f3a3d;font-size:13px;text-decoration:none;box-shadow:0 6px 18px -10px rgba(60,20,40,.5);transition:transform .2s}
+.selo-findable b{font-weight:500;color:#04152B}
+.selo-findable img{border-radius:6px}
+.foot a.selo-findable{color:#4f3a3d;padding:6px 16px 6px 8px}
+@media (hover:hover) and (pointer:fine){.selo-findable:hover{transform:translateY(-2px)}}
+.lk .selo-findable{margin-top:14px}
+@media (max-width:639px){
+  .telas .foot.closing{padding-top:84px;padding-bottom:calc(20px + var(--bar) + env(safe-area-inset-bottom,0px))}
+  .telas .foot .legal{gap:8px;padding-top:10px}
+  .telas .foot .selo-findable{min-height:40px}
+}
