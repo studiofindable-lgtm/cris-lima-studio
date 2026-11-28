@@ -836,3 +836,24 @@ html:has(body.telas){scroll-behavior:auto}
   .telas .foot .legal{gap:8px;padding-top:10px}
   .telas .foot .selo-findable{min-height:40px}
 }
+
+/* ---- celular: cada procedimento é um cartão ---- */
+@media (max-width:639px){
+  .plist,.telas .plist{background:transparent;border:0;padding:0;display:grid;gap:10px}
+  .plist .prow,.telas .plist .prow{display:grid;grid-template-columns:1fr auto;grid-template-areas:"nome preco" "tempo ir";align-items:center;gap:10px 14px;padding:16px;margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 24px -20px rgba(150,60,90,.5)}
+  .plist .prow .n{grid-area:nome;display:block;font:500 23px/1.15 var(--serif);color:var(--ink)}
+  .plist .prow .n b{display:block;font:inherit}
+  .plist .prow .n small{display:block;margin-top:4px;font:400 14px/1.35 var(--sans);color:var(--mute)}
+  .plist .prow .meta{grid-area:tempo;display:inline-flex;align-items:center;align-self:center;justify-self:start;margin:0;padding:6px 12px;border-radius:999px;background:var(--blush);color:var(--gold-d);font-size:13px;font-weight:500}
+  .plist .prow .p{grid-area:preco;align-self:start;text-align:right;font:600 26px/1 var(--serif);color:var(--gold-d)}
+  .plist .prow .p small{margin-bottom:5px;font-size:10px}
+  .plist .prow .go{grid-area:ir;grid-column:auto;justify-self:end;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border:0;border-radius:999px;background:var(--rg);color:#2e1c1a;font:500 15px/1 var(--sans);letter-spacing:.02em;box-shadow:0 10px 20px -12px rgba(160,60,90,.7)}
+  .plist .pgroup{margin:14px 0 2px;padding:10px 14px;border:0;border-radius:12px;background:var(--blush)}
+  .plist .pgroup:first-child{margin-top:0;border-radius:12px}
+}
+@media (max-width:639px){
+  .plist .prow,.telas .plist .prow{grid-template-areas:"nome preco" "nome ir";align-items:start}
+  .plist .prow .n{align-self:center}
+  .plist .prow .meta{display:flex;width:max-content;margin-top:10px}
+  .plist .prow .go{align-self:end;min-height:42px;padding:0 20px}
+}
